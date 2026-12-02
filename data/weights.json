@@ -18,7 +18,7 @@
     "put_call": 0.0
   },
   "scale": 0.8,
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "samples": 534,
   "factor_stats": {
     "adr": {
@@ -177,14 +177,14 @@
     "trust": 0.0,
     "margin": 0.0,
     "fut_oi": 0.0,
-    "news_market": 1.48,
-    "news_stock": 1.19,
+    "news_market": 1.51,
+    "news_stock": 1.22,
     "revenue": 0.0,
     "holders": 0.0,
     "sbl": 1.11,
     "put_call": 0.0
   },
-  "previous_scale": 0.7,
+  "previous_scale": 0.8,
   "removed": {
     "night": "459 筆驗證不顯著（r=-0.114, t=-2.5）",
     "foreign": "457 筆驗證不顯著（r=-0.076, t=-1.6）",
