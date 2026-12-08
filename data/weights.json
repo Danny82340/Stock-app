@@ -18,7 +18,7 @@
     "put_call": 0.0
   },
   "scale": 0.65,
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "samples": 586,
   "factor_stats": {
     "adr": {
@@ -177,7 +177,7 @@
     "trust": 0.0,
     "margin": 0.0,
     "fut_oi": 0.0,
-    "news_market": 1.49,
+    "news_market": 1.43,
     "news_stock": 1.2,
     "revenue": 0.0,
     "holders": 0.0,
@@ -240,7 +240,7 @@
       "weight": 0.0
     }
   },
-  "week_samples": 534,
+  "week_samples": 546,
   "previous_week_factors": {
     "carry": 0.0,
     "flows": 0.0,
