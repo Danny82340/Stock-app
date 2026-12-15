@@ -18,7 +18,7 @@
     "put_call": 0.0
   },
   "scale": 0.65,
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "samples": 637,
   "factor_stats": {
     "adr": {
@@ -172,13 +172,13 @@
     "us_index": 1.48,
     "nvda": 1.43,
     "vix": 1.79,
-    "limit": 1.28,
+    "limit": 1.29,
     "foreign": 0.0,
     "trust": 0.0,
     "margin": 0.0,
     "fut_oi": 0.0,
-    "news_market": 1.41,
-    "news_stock": 1.18,
+    "news_market": 1.4,
+    "news_stock": 1.16,
     "revenue": 0.0,
     "holders": 0.0,
     "sbl": 1.1,
