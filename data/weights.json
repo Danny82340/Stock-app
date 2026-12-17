@@ -5,21 +5,21 @@
     "us_index": 1.48,
     "nvda": 1.43,
     "vix": 1.79,
-    "limit": 1.29,
+    "limit": 1.3,
     "foreign": 0.0,
     "trust": 0.0,
     "margin": 0.0,
     "fut_oi": 0.0,
     "news_market": 1.35,
-    "news_stock": 1.14,
+    "news_stock": 1.16,
     "revenue": 0.0,
     "holders": 0.0,
     "sbl": 1.1,
     "put_call": 0.0
   },
   "scale": 0.65,
-  "updated": "2026-12-16",
-  "samples": 663,
+  "updated": "2026-12-17",
+  "samples": 676,
   "factor_stats": {
     "adr": {
       "acc": 0.603,
@@ -67,48 +67,48 @@
       "weight": 1.79
     },
     "limit": {
-      "acc": 0.582,
-      "n": 294,
-      "live_n": 44,
-      "r": 0.2318,
-      "t": 4.07,
-      "live_acc": 0.318,
-      "weight": 1.29
+      "acc": 0.584,
+      "n": 296,
+      "live_n": 46,
+      "r": 0.2345,
+      "t": 4.14,
+      "live_acc": 0.348,
+      "weight": 1.3
     },
     "foreign": {
-      "acc": 0.477,
-      "n": 562,
-      "live_n": 562,
-      "r": -0.0824,
-      "t": -1.96,
-      "live_acc": 0.477,
+      "acc": 0.48,
+      "n": 571,
+      "live_n": 571,
+      "r": -0.0672,
+      "t": -1.61,
+      "live_acc": 0.48,
       "weight": 0.0
     },
     "trust": {
-      "acc": 0.459,
-      "n": 279,
-      "live_n": 279,
-      "r": 0.0399,
-      "t": 0.66,
-      "live_acc": 0.459,
+      "acc": 0.463,
+      "n": 285,
+      "live_n": 285,
+      "r": 0.0414,
+      "t": 0.7,
+      "live_acc": 0.463,
       "weight": 0.0
     },
     "margin": {
-      "acc": 0.639,
-      "n": 97,
-      "live_n": 97,
-      "r": 0.1376,
-      "t": 1.35,
-      "live_acc": 0.639,
+      "acc": 0.614,
+      "n": 101,
+      "live_n": 101,
+      "r": 0.0761,
+      "t": 0.76,
+      "live_acc": 0.614,
       "weight": 0.0
     },
     "fut_oi": {
-      "acc": 0.556,
-      "n": 561,
-      "live_n": 561,
+      "acc": 0.544,
+      "n": 574,
+      "live_n": 574,
       "r": 0.0,
       "t": 0.0,
-      "live_acc": 0.556,
+      "live_acc": 0.544,
       "weight": 0.0
     },
     "news_market": {
@@ -121,30 +121,30 @@
       "weight": 1.35
     },
     "news_stock": {
-      "acc": 0.538,
-      "n": 418,
-      "live_n": 418,
-      "r": 0.1821,
-      "t": 3.78,
-      "live_acc": 0.538,
-      "weight": 1.14
+      "acc": 0.543,
+      "n": 422,
+      "live_n": 422,
+      "r": 0.1832,
+      "t": 3.82,
+      "live_acc": 0.543,
+      "weight": 1.16
     },
     "revenue": {
-      "acc": 0.45,
-      "n": 360,
-      "live_n": 360,
-      "r": -0.0482,
-      "t": -0.91,
-      "live_acc": 0.45,
+      "acc": 0.46,
+      "n": 367,
+      "live_n": 367,
+      "r": -0.0207,
+      "t": -0.4,
+      "live_acc": 0.46,
       "weight": 0.0
     },
     "holders": {
-      "acc": 0.459,
-      "n": 246,
-      "live_n": 246,
-      "r": -0.1121,
-      "t": -1.76,
-      "live_acc": 0.459,
+      "acc": 0.458,
+      "n": 249,
+      "live_n": 249,
+      "r": -0.1029,
+      "t": -1.63,
+      "live_acc": 0.458,
       "weight": 0.0
     },
     "sbl": {
@@ -157,12 +157,12 @@
       "weight": 1.1
     },
     "put_call": {
-      "acc": 0.561,
-      "n": 487,
-      "live_n": 487,
+      "acc": 0.546,
+      "n": 500,
+      "live_n": 500,
       "r": 0.0,
       "t": 0.0,
-      "live_acc": 0.561,
+      "live_acc": 0.546,
       "weight": 0.0
     }
   },
@@ -177,8 +177,8 @@
     "trust": 0.0,
     "margin": 0.0,
     "fut_oi": 0.0,
-    "news_market": 1.4,
-    "news_stock": 1.16,
+    "news_market": 1.35,
+    "news_stock": 1.14,
     "revenue": 0.0,
     "holders": 0.0,
     "sbl": 1.1,
@@ -187,13 +187,13 @@
   "previous_scale": 0.65,
   "removed": {
     "night": "459 筆驗證不顯著（r=-0.114, t=-2.5）",
-    "foreign": "562 筆驗證不顯著（r=-0.082, t=-2.0）",
-    "trust": "279 筆驗證不顯著（r=+0.040, t=+0.7）",
-    "margin": "97 筆驗證不顯著（r=+0.138, t=+1.4）",
-    "fut_oi": "561 筆驗證不顯著（r=+0.000, t=+0.0）",
-    "revenue": "360 筆驗證不顯著（r=-0.048, t=-0.9）",
-    "holders": "246 筆驗證不顯著（r=-0.112, t=-1.8）",
-    "put_call": "487 筆驗證不顯著（r=+0.000, t=+0.0）"
+    "foreign": "571 筆驗證不顯著（r=-0.067, t=-1.6）",
+    "trust": "285 筆驗證不顯著（r=+0.041, t=+0.7）",
+    "margin": "101 筆驗證不顯著（r=+0.076, t=+0.8）",
+    "fut_oi": "574 筆驗證不顯著（r=+0.000, t=+0.0）",
+    "revenue": "367 筆驗證不顯著（r=-0.021, t=-0.4）",
+    "holders": "249 筆驗證不顯著（r=-0.103, t=-1.6）",
+    "put_call": "500 筆驗證不顯著（r=+0.000, t=+0.0）"
   },
   "week_removed": {
     "carry": "103 筆實盤驗證不顯著（r=-0.187, t=-0.9）",
@@ -240,7 +240,7 @@
       "weight": 0.0
     }
   },
-  "week_samples": 611,
+  "week_samples": 621,
   "previous_week_factors": {
     "carry": 0.0,
     "flows": 0.0,
